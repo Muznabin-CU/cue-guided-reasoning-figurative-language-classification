@@ -1,0 +1,12 @@
+# Google Colab already has most of these; the notebook installs vaderSentiment and the spaCy model itself.
+torch>=2.1
+transformers>=4.40
+sentencepiece
+scikit-learn
+pandas
+numpy
+matplotlib
+spacy>=3.7
+vaderSentiment
+jupyter
+# After installing: python -m spacy download en_core_web_sm

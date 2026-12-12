@@ -1,0 +1,11 @@
+# Datasets and caches downloaded by the notebook
+flute/
+magpie/
+outputs/
+outputs.zip
+# Model weights and Python caches
+*.bin
+*.safetensors
+*.pt
+__pycache__/
+.ipynb_checkpoints/
